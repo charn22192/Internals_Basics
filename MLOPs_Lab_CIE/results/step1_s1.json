@@ -1,0 +1,22 @@
+{
+    "experiment_name": "chemreact-reaction-yield-pct",
+    "models": [
+        {
+            "name": "Lasso",
+            "mae": 7.58211858001921,
+            "rmse": 8.98170811097262,
+            "r2": -0.03332596967525925,
+            "mape": 11.071371213122978
+        },
+        {
+            "name": "RandomForest",
+            "mae": 10.52922,
+            "rmse": 13.138251005289852,
+            "r2": -1.2110297158126477,
+            "mape": 15.116408249676608
+        }
+    ],
+    "best_model": "Lasso",
+    "best_metric_name": "mae",
+    "best_metric_value": 7.58211858001921
+}

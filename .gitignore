@@ -1,0 +1,5 @@
+MLOPs_Lab_CIE/venv/
+MLOPs_Lab_CIE/mlruns/
+MLOPs_Lab_CIE/logs/
+__pycache__/
+*.pyc

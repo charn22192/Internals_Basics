@@ -1,0 +1,23 @@
+{
+    "total_predictions": 37,
+    "mean_prediction": 53.56450343847316,
+    "drift_detected": false,
+    "alerts": [
+        {
+            "feature": "temperature_c",
+            "train_mean": 120.704,
+            "live_mean": 121.62972972972973,
+            "shift": 0.9257297297297384,
+            "threshold": 43.2,
+            "status": "OK"
+        },
+        {
+            "feature": "pressure_atm",
+            "train_mean": 5.468,
+            "live_mean": 5.375675675675675,
+            "shift": 0.09232432432432525,
+            "threshold": 2.0,
+            "status": "OK"
+        }
+    ]
+}
